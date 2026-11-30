@@ -3,26 +3,6 @@
     {
       "acknowledgement_ts": null,
       "category": "重大インシデント",
-      "company_name": "ＡＦＣ－ＨＤ",
-      "disclosed_at": "2026-09-01 10:45",
-      "disclosure_id": "140120260901529585",
-      "document_url": "https://www.release.tdnet.info/inbs/140120260901529585.pdf",
-      "parent_ts": "1788237670.131079",
-      "posted_at": "2026-09-01T13:41:10.207786+09:00",
-      "related_disclosures": [],
-      "request_reply_ts": null,
-      "requesting_user_id": null,
-      "research_attempts": 0,
-      "research_completed_at": "2026-09-01T23:20:56.795739+09:00",
-      "research_status": "completed",
-      "score": 92,
-      "security_code": "2927",
-      "tier": 1,
-      "title": "連結子会社株式会社さいか屋における株式の監理銘柄（確認中）指定に関するお知らせ"
-    },
-    {
-      "acknowledgement_ts": null,
-      "category": "重大インシデント",
       "company_name": "ジェイ・エス・ビー",
       "disclosed_at": "2026-09-01 15:30",
       "disclosure_id": "140120260821524298",
@@ -39884,7 +39864,7 @@
       "requesting_user_id": null,
       "research_attempts": 0,
       "research_completed_at": null,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 85,
       "security_code": "8848",
       "tier": 1,
@@ -39903,7 +39883,7 @@
       "requesting_user_id": null,
       "research_attempts": 0,
       "research_completed_at": null,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 85,
       "security_code": "4222",
       "tier": 1,
@@ -39922,7 +39902,7 @@
       "requesting_user_id": null,
       "research_attempts": 0,
       "research_completed_at": null,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 82,
       "security_code": "149A",
       "tier": 1,
@@ -39941,7 +39921,7 @@
       "requesting_user_id": null,
       "research_attempts": 0,
       "research_completed_at": null,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 82,
       "security_code": "4444",
       "tier": 1,
@@ -39960,7 +39940,7 @@
       "requesting_user_id": null,
       "research_attempts": 0,
       "research_completed_at": null,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 82,
       "security_code": "3647",
       "tier": 1,
@@ -40020,7 +40000,7 @@
       "posted_at": "2026-11-27T13:11:42.260440+09:00",
       "ratio": 0.0865,
       "research_attempts": 0,
-      "research_status": "queued",
+      "research_status": "expired",
       "score": 90,
       "security_code": "6932",
       "submit_date": "2026-11-25",
@@ -41025,11 +41005,612 @@
       "submit_date": "2026-11-26",
       "tier": 1,
       "title": "カナメ・キャピタル・エルピー（Ｋａｎａｍｅ　Ｃａｐｉｔａｌ，Ｌ．Ｐ．）による大量保有報告"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｒ－サンケイＲＥ",
+      "disclosed_at": "2026-11-30 16:30",
+      "disclosure_id": "140120261130588594",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588594.pdf",
+      "parent_ts": "1796024376.729609",
+      "posted_at": "2026-11-30T16:39:36.751190+09:00",
+      "related_disclosures": [
+        "2026-11-27 17:00 （変更）「シティインデックスフィフスによるサンケイリアルエステート投資法人（2972）投資口に対する公開買付に関する賛同及び応募中立の意見表明」の一部変更 (https://www.release.tdnet.info/inbs/140120261127587811.pdf)",
+        "2026-11-30 16:30 （変更）「シティインデックスフィフスによるサンケイリアルエステート投資法人（2972）投資口に対する公開買付に関する賛同及び応募中立の意見表明」の一部変更 (https://www.release.tdnet.info/inbs/140120261130588595.pdf)"
+      ],
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": "2026-11-30T16:40:21.492196+09:00",
+      "research_status": "completed",
+      "score": 95,
+      "security_code": "2972",
+      "tier": 1,
+      "title": "株式会社シティインデックスフィフスによるサンケイリアルエステート投資法人（証券コード：2972）投資口に対する公開買付けの買付条件等の変更"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｒ－サンケイＲＥ",
+      "disclosed_at": "2026-11-30 16:30",
+      "disclosure_id": "140120261130588595",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588595.pdf",
+      "parent_ts": "1796024376.789769",
+      "posted_at": "2026-11-30T16:39:36.808760+09:00",
+      "related_disclosures": [
+        "2026-11-27 17:00 （変更）「シティインデックスフィフスによるサンケイリアルエステート投資法人（2972）投資口に対する公開買付に関する賛同及び応募中立の意見表明」の一部変更 (https://www.release.tdnet.info/inbs/140120261127587811.pdf)",
+        "2026-11-30 16:30 株式会社シティインデックスフィフスによるサンケイリアルエステート投資法人（証券コード：2972）投資口に対する公開買付けの買付条件等の変更 (https://www.release.tdnet.info/inbs/140120261130588594.pdf)"
+      ],
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": "2026-11-30T16:40:47.136252+09:00",
+      "research_status": "completed",
+      "score": 95,
+      "security_code": "2972",
+      "tier": 1,
+      "title": "（変更）「シティインデックスフィフスによるサンケイリアルエステート投資法人（2972）投資口に対する公開買付に関する賛同及び応募中立の意見表明」の一部変更"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "ディーエヌエー",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261130588712",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588712.pdf",
+      "parent_ts": "1796024376.847049",
+      "posted_at": "2026-11-30T16:39:36.866249+09:00",
+      "related_disclosures": [],
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": "2026-11-30T16:41:12.018493+09:00",
+      "research_status": "completed",
+      "score": 95,
+      "security_code": "2432",
+      "tier": 1,
+      "title": "当社連結子会社（株式会社データホライゾン）に対する公開買付けに係る契約締結及び当社連結子会社の異動（予定）並びに吸収分割の実施方針に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｇ－データＨＲ",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261130588201",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588201.pdf",
+      "parent_ts": "1796024376.925939",
+      "posted_at": "2026-11-30T16:39:36.944221+09:00",
+      "related_disclosures": [
+        "2026-11-30 16:00 日本生命保険相互会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ (https://www.release.tdnet.info/inbs/140120261127587955.pdf)"
+      ],
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": "2026-11-30T16:41:52.734345+09:00",
+      "research_status": "completed",
+      "score": 95,
+      "security_code": "3628",
+      "tier": 1,
+      "title": "日本生命保険相互会社による株式会社データホライゾン(証券コード:3628)の株券等に対する公開買付けの開始に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｇ－データＨＲ",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261127587955",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261127587955.pdf",
+      "parent_ts": "1796024376.991649",
+      "posted_at": "2026-11-30T16:39:37.015105+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 95,
+      "security_code": "3628",
+      "tier": 1,
+      "title": "日本生命保険相互会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｉｎｅ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588844",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588844.pdf",
+      "parent_ts": "1796024377.052689",
+      "posted_at": "2026-11-30T16:39:37.071259+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 95,
+      "security_code": "4933",
+      "tier": 1,
+      "title": "（訂正）公開買付開始公告の訂正に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "郵船",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588545",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588545.pdf",
+      "parent_ts": "1796024377.105729",
+      "posted_at": "2026-11-30T16:39:37.122254+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 95,
+      "security_code": "9101",
+      "tier": 1,
+      "title": "ＮＳユナイテッド海運株式会社株式（証券コード：9110）に対する公開買付けの開始に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "アクティビズム・ガバナンス",
+      "company_name": "Ｇ－エルテス",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261127588141",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261127588141.pdf",
+      "parent_ts": "1796024377.164799",
+      "posted_at": "2026-11-30T16:39:37.182879+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 92,
+      "security_code": "3967",
+      "tier": 1,
+      "title": "臨時株主総会招集のための基準日設定に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "アクティビズム・ガバナンス",
+      "company_name": "Ｇ－ｊＧｒｏｕｐ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588738",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588738.pdf",
+      "parent_ts": "1796024377.229289",
+      "posted_at": "2026-11-30T16:39:37.248203+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 92,
+      "security_code": "3063",
+      "tier": 1,
+      "title": "臨時株主総会招集のための基準日設定に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "アクティビズム・ガバナンス",
+      "company_name": "東北銀",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588292",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588292.pdf",
+      "parent_ts": "1796024377.294279",
+      "posted_at": "2026-11-30T16:39:37.307846+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 92,
+      "security_code": "8349",
+      "tier": 1,
+      "title": "臨時株主総会及び種類株主総会招集のための基準日設定の取消しに関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "業績・財務",
+      "company_name": "トーシンＨＤ",
+      "disclosed_at": "2026-11-30 14:30",
+      "disclosure_id": "140120261130588767",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588767.pdf",
+      "parent_ts": "1796024377.343039",
+      "posted_at": "2026-11-30T16:39:37.358944+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 92,
+      "security_code": "9444",
+      "tier": 1,
+      "title": "（開示事項の経過）会社更生手続開始決定に関する株主による特別抗告及び許可抗告に対する最高裁判所の棄却決定に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "不動テトラ",
+      "disclosed_at": "2026-11-30 16:30",
+      "disclosure_id": "140120261130588654",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588654.pdf",
+      "parent_ts": "1796024377.400179",
+      "posted_at": "2026-11-30T16:39:37.418743+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 90,
+      "security_code": "1813",
+      "tier": 1,
+      "title": "子会社の異動（持分法適用関連会社の連結子会社化）に関する基本合意書締結のお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "シーラＨＤ",
+      "disclosed_at": "2026-11-30 16:30",
+      "disclosure_id": "140120261130588758",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588758.pdf",
+      "parent_ts": "1796024377.474219",
+      "posted_at": "2026-11-30T16:39:37.490079+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 88,
+      "security_code": "8887",
+      "tier": 1,
+      "title": "株式会社TAPPの株式取得および簡易株式交換による完全子会社化ならびに株式会社シーラホールディングスと同社との経営統合に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｇ－イオレ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588284",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588284.pdf",
+      "parent_ts": "1796024377.527529",
+      "posted_at": "2026-11-30T16:39:37.543243+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 88,
+      "security_code": "2334",
+      "tier": 1,
+      "title": "【開示事項の経過】株式交換によるWOODMAN株式会社の完全子会社化完了のお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "明光ネット",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588676",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588676.pdf",
+      "parent_ts": "1796024377.586509",
+      "posted_at": "2026-11-30T16:39:37.603869+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 88,
+      "security_code": "4668",
+      "tier": 1,
+      "title": "完全子会社の吸収合併（簡易合併・略式合併）に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｇ－インフォメティス",
+      "disclosed_at": "2026-11-30 16:30",
+      "disclosure_id": "140120261130588863",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588863.pdf",
+      "parent_ts": "1796024377.647599",
+      "posted_at": "2026-11-30T16:39:37.664573+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 85,
+      "security_code": "281A",
+      "tier": 1,
+      "title": "第三者割当によるインフォメティス株式会社第10回新株予約権（行使価額修正条項付）の大量行使並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "ＤＮホールディングス",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261130588462",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588462.pdf",
+      "parent_ts": "1796024377.701169",
+      "posted_at": "2026-11-30T16:39:37.716350+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 85,
+      "security_code": "7377",
+      "tier": 1,
+      "title": "主要株主である筆頭株主の異動に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "いい生活",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588766",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588766.pdf",
+      "parent_ts": "1796024377.759439",
+      "posted_at": "2026-11-30T16:39:37.780356+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 85,
+      "security_code": "3796",
+      "tier": 1,
+      "title": "第三者割当による新株式の発行及び自己株式の処分の払込完了並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "コプロＨＤ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261124585321",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261124585321.pdf",
+      "parent_ts": "1796024377.826519",
+      "posted_at": "2026-11-30T16:39:37.841389+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 85,
+      "security_code": "7059",
+      "tier": 1,
+      "title": "主要株主の異動に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "M&A・所有構造",
+      "company_name": "Ｇ－ＳＢＩインシュ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588774",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588774.pdf",
+      "parent_ts": "1796024377.887609",
+      "posted_at": "2026-11-30T16:39:37.904735+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 85,
+      "security_code": "7326",
+      "tier": 1,
+      "title": "主要株主の異動に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "重大インシデント",
+      "company_name": "Ｇ－インフキュリオン",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261130588406",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588406.pdf",
+      "parent_ts": "1796024377.943259",
+      "posted_at": "2026-11-30T16:39:37.960080+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "438A",
+      "tier": 1,
+      "title": "「Wallet Station」への不正アクセスに関する緊急点検の完了および本システムの提供再開について（第５報）"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "鈴与シンワ",
+      "disclosed_at": "2026-11-30 16:00",
+      "disclosure_id": "140120261130588449",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588449.pdf",
+      "parent_ts": "1796024378.023959",
+      "posted_at": "2026-11-30T16:39:38.041455+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "9360",
+      "tier": 1,
+      "title": "第三者割当による自己株式処分の払込完了に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "トウキョウベース",
+      "disclosed_at": "2026-11-30 15:45",
+      "disclosure_id": "140120261130588591",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588591.pdf",
+      "parent_ts": "1796024378.084579",
+      "posted_at": "2026-11-30T16:39:38.102836+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "3415",
+      "tier": 1,
+      "title": "第三者割当による自己株式処分（現物出資）に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "重大インシデント",
+      "company_name": "トレファク",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588555",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588555.pdf",
+      "parent_ts": "1796024378.145229",
+      "posted_at": "2026-11-30T16:39:38.160135+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "3093",
+      "tier": 1,
+      "title": "当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "Ｇ－アクセルＭ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588831",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588831.pdf",
+      "parent_ts": "1796024378.199859",
+      "posted_at": "2026-11-30T16:39:38.216453+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "3624",
+      "tier": 1,
+      "title": "第三者割当による第34回新株予約権の払込完了に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "Ｇ－シンバイオ製薬",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588851",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588851.pdf",
+      "parent_ts": "1796024378.253909",
+      "posted_at": "2026-11-30T16:39:38.271667+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "4582",
+      "tier": 1,
+      "title": "第三者割当により発行された第70回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "重大インシデント",
+      "company_name": "池上通",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588308",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588308.pdf",
+      "parent_ts": "1796024378.307109",
+      "posted_at": "2026-11-30T16:39:38.322147+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "6771",
+      "tier": 1,
+      "title": "当社に対するサイバー攻撃に関するお知らせ(第4報）"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "重大インシデント",
+      "company_name": "フクダ電子",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261130588214",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588214.pdf",
+      "parent_ts": "1796024378.364129",
+      "posted_at": "2026-11-30T16:39:38.382001+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "6960",
+      "tier": 1,
+      "title": "第三者委員会調査報告書の提言に基づく再発防止策の実施等に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "丸井Ｇ",
+      "disclosed_at": "2026-11-30 15:30",
+      "disclosure_id": "140120261128588176",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261128588176.pdf",
+      "parent_ts": "1796024378.420359",
+      "posted_at": "2026-11-30T16:39:38.436782+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "8252",
+      "tier": 1,
+      "title": "第三者割当による自己株式処分の払込完了に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "重大インシデント",
+      "company_name": "オリエンタル白石",
+      "disclosed_at": "2026-11-30 15:00",
+      "disclosure_id": "140120261130588209",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261130588209.pdf",
+      "parent_ts": "1796024378.477679",
+      "posted_at": "2026-11-30T16:39:38.494854+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "1786",
+      "tier": 1,
+      "title": "当社連結子会社による訴訟の提起に関するお知らせ"
+    },
+    {
+      "acknowledgement_ts": null,
+      "category": "資本政策",
+      "company_name": "京都機械工具",
+      "disclosed_at": "2026-11-30 15:00",
+      "disclosure_id": "140120261127587835",
+      "document_url": "https://www.release.tdnet.info/inbs/140120261127587835.pdf",
+      "parent_ts": "1796024378.530309",
+      "posted_at": "2026-11-30T16:39:38.544118+09:00",
+      "request_reply_ts": null,
+      "requesting_user_id": null,
+      "research_attempts": 0,
+      "research_completed_at": null,
+      "research_status": "queued",
+      "score": 82,
+      "security_code": "5966",
+      "tier": 1,
+      "title": "第三者割当により発行される第１回新株予約権（固定行使価額型）の払込完了に関するお知らせ"
     }
   ],
   "failed_items": [],
   "last_highlight_date": "2026-11-27",
-  "last_holdings_check_at": "2026-11-30T12:21:31.137322+09:00",
+  "last_holdings_check_at": "2026-11-30T16:39:34.702056+09:00",
   "last_slack_poll_at": null,
   "last_successful_tdnet_check": "2026-11-27T16:52:20.892757+09:00",
   "processed_disclosures": {
@@ -41153,14 +41734,6 @@
       "security_code": "6030",
       "tier": 3
     },
-    "140120260813519739": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207962+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "329A",
-      "tier": 3
-    },
     "140120260814520850": {
       "disclosed_at": "2026-11-13T13:00:00+09:00",
       "first_seen": "2026-11-13T15:08:21.348372+09:00",
@@ -41191,14 +41764,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "9035",
-      "tier": 9
-    },
-    "140120260817521997": {
-      "disclosed_at": "2026-09-01T11:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208052+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6517",
       "tier": 9
     },
     "140120260817522012": {
@@ -41649,14 +42214,6 @@
       "security_code": "4109",
       "tier": 9
     },
-    "140120260827527355": {
-      "disclosed_at": "2026-09-01T11:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208037+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "4845",
-      "tier": 1
-    },
     "140120260827527443": {
       "disclosed_at": "2026-09-01T17:15:00+09:00",
       "first_seen": "2026-09-01T18:36:40.241654+09:00",
@@ -41767,14 +42324,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "3641",
-      "tier": 9
-    },
-    "140120260828528044": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207909+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8078",
       "tier": 9
     },
     "140120260828528054": {
@@ -41921,14 +42470,6 @@
       "security_code": "2338",
       "tier": 9
     },
-    "140120260831528542": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207972+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "3940",
-      "tier": 9
-    },
     "140120260831528575": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.242941+09:00",
@@ -42041,14 +42582,6 @@
       "security_code": "135A",
       "tier": 3
     },
-    "140120260831528850": {
-      "disclosed_at": "2026-09-01T11:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208032+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "1961",
-      "tier": 9
-    },
     "140120260831528882": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243835+09:00",
@@ -42081,14 +42614,6 @@
       "security_code": "8411",
       "tier": 9
     },
-    "140120260831528940": {
-      "disclosed_at": "2026-09-01T11:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208023+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8163",
-      "tier": 9
-    },
     "140120260831528949": {
       "disclosed_at": "2026-09-01T17:00:00+09:00",
       "first_seen": "2026-09-01T18:36:40.241880+09:00",
@@ -42096,14 +42621,6 @@
       "posted": false,
       "security_code": "3104",
       "tier": 3
-    },
-    "140120260831528967": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207904+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8032",
-      "tier": 9
     },
     "140120260831528992": {
       "disclosed_at": "2026-09-01T14:00:00+09:00",
@@ -42129,28 +42646,12 @@
       "security_code": "2499",
       "tier": 9
     },
-    "140120260831529023": {
-      "disclosed_at": "2026-09-01T11:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208046+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6272",
-      "tier": 9
-    },
     "140120260831529040": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.242967+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "278A",
-      "tier": 9
-    },
-    "140120260831529042": {
-      "disclosed_at": "2026-09-01T11:40:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208004+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "9036",
       "tier": 9
     },
     "140120260831529048": {
@@ -42329,14 +42830,6 @@
       "security_code": "4563",
       "tier": 3
     },
-    "140120260831529158": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207957+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "2726",
-      "tier": 9
-    },
     "140120260831529163": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243932+09:00",
@@ -42367,14 +42860,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "4403",
-      "tier": 9
-    },
-    "140120260831529198": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207990+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6521",
       "tier": 9
     },
     "140120260831529199": {
@@ -42625,14 +43110,6 @@
       "security_code": "8802",
       "tier": 9
     },
-    "140120260901529309": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207893+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "5290",
-      "tier": 9
-    },
     "140120260901529320": {
       "disclosed_at": "2026-09-01T17:00:00+09:00",
       "first_seen": "2026-09-01T18:36:40.241870+09:00",
@@ -42695,14 +43172,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "7957",
-      "tier": 9
-    },
-    "140120260901529358": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207914+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8381",
       "tier": 9
     },
     "140120260901529363": {
@@ -42769,14 +43238,6 @@
       "security_code": "6538",
       "tier": 9
     },
-    "140120260901529396": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208000+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8927",
-      "tier": 2
-    },
     "140120260901529398": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243111+09:00",
@@ -42799,14 +43260,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "3023",
-      "tier": 9
-    },
-    "140120260901529406": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207919+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "9303",
       "tier": 9
     },
     "140120260901529410": {
@@ -42849,14 +43302,6 @@
       "security_code": "4046",
       "tier": 9
     },
-    "140120260901529428": {
-      "disclosed_at": "2026-09-01T10:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208075+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "7022",
-      "tier": 9
-    },
     "140120260901529429": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.244002+09:00",
@@ -42871,14 +43316,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "6413",
-      "tier": 9
-    },
-    "140120260901529433": {
-      "disclosed_at": "2026-09-01T12:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207938+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6592",
       "tier": 9
     },
     "140120260901529438": {
@@ -42913,14 +43350,6 @@
       "security_code": "7287",
       "tier": 1
     },
-    "140120260901529446": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207953+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "1979",
-      "tier": 9
-    },
     "140120260901529448": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243046+09:00",
@@ -42944,22 +43373,6 @@
       "posted": false,
       "security_code": "6806",
       "tier": 9
-    },
-    "140120260901529459": {
-      "disclosed_at": "2026-09-01T10:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208080+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "9507",
-      "tier": 9
-    },
-    "140120260901529460": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207977+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "3967",
-      "tier": 1
     },
     "140120260901529462": {
       "disclosed_at": "2026-09-01T14:00:00+09:00",
@@ -42993,14 +43406,6 @@
       "security_code": "6379",
       "tier": 9
     },
-    "140120260901529476": {
-      "disclosed_at": "2026-09-01T10:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208065+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "2411",
-      "tier": 9
-    },
     "140120260901529478": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243728+09:00",
@@ -43024,14 +43429,6 @@
       "posted": false,
       "security_code": "7447",
       "tier": 3
-    },
-    "140120260901529484": {
-      "disclosed_at": "2026-09-01T10:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208070+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6495",
-      "tier": 9
     },
     "140120260901529485": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
@@ -43185,30 +43582,6 @@
       "security_code": "146A",
       "tier": 3
     },
-    "140120260901529535": {
-      "disclosed_at": "2026-09-01T10:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208060+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "13294",
-      "tier": 9
-    },
-    "140120260901529536": {
-      "disclosed_at": "2026-09-01T11:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208018+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "5929",
-      "tier": 9
-    },
-    "140120260901529538": {
-      "disclosed_at": "2026-09-01T11:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208042+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "5195",
-      "tier": 9
-    },
     "140120260901529542": {
       "disclosed_at": "2026-09-01T15:00:00+09:00",
       "first_seen": "2026-09-01T18:36:40.244249+09:00",
@@ -43241,14 +43614,6 @@
       "security_code": "3099",
       "tier": 9
     },
-    "140120260901529551": {
-      "disclosed_at": "2026-09-01T13:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207870+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6339",
-      "tier": 9
-    },
     "140120260901529552": {
       "disclosed_at": "2026-09-07T11:00:00+09:00",
       "first_seen": "2026-09-07T11:04:32.157746+09:00",
@@ -43264,22 +43629,6 @@
       "posted": false,
       "security_code": "9065",
       "tier": 9
-    },
-    "140120260901529554": {
-      "disclosed_at": "2026-09-01T11:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208009+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "20704",
-      "tier": 9
-    },
-    "140120260901529555": {
-      "disclosed_at": "2026-09-01T10:35:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208056+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "3329",
-      "tier": 3
     },
     "140120260901529558": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
@@ -43329,14 +43678,6 @@
       "security_code": "7083",
       "tier": 9
     },
-    "140120260901529580": {
-      "disclosed_at": "2026-09-01T11:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208013+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "4709",
-      "tier": 9
-    },
     "140120260901529581": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243940+09:00",
@@ -43353,28 +43694,12 @@
       "security_code": "7946",
       "tier": 9
     },
-    "140120260901529585": {
-      "disclosed_at": "2026-09-01T10:45:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207843+09:00",
-      "language": "ja",
-      "posted": true,
-      "security_code": "2927",
-      "tier": 1
-    },
     "140120260901529591": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243400+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "5020",
-      "tier": 9
-    },
-    "140120260901529594": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207899+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "7686",
       "tier": 9
     },
     "140120260901529595": {
@@ -43617,14 +43942,6 @@
       "security_code": "3064",
       "tier": 9
     },
-    "140120260901529673": {
-      "disclosed_at": "2026-09-01T11:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.208027+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8783",
-      "tier": 9
-    },
     "140120260901529675": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243611+09:00",
@@ -43656,22 +43973,6 @@
       "posted": false,
       "security_code": "6194",
       "tier": 9
-    },
-    "140120260901529689": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207981+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "5423",
-      "tier": 9
-    },
-    "140120260901529691": {
-      "disclosed_at": "2026-09-01T13:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207860+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "5851",
-      "tier": 3
     },
     "140120260901529702": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
@@ -43705,14 +44006,6 @@
       "security_code": "5027",
       "tier": 9
     },
-    "140120260901529715": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207888+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "1951",
-      "tier": 9
-    },
     "140120260901529717": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243817+09:00",
@@ -43743,22 +44036,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "9401",
-      "tier": 9
-    },
-    "140120260901529732": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207985+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6457",
-      "tier": 9
-    },
-    "140120260901529737": {
-      "disclosed_at": "2026-09-01T12:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207924+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "2815",
       "tier": 9
     },
     "140120260901529740": {
@@ -43809,14 +44086,6 @@
       "security_code": "3121",
       "tier": 1
     },
-    "140120260901529760": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207967+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "3557",
-      "tier": 2
-    },
     "140120260901529761": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.244065+09:00",
@@ -43833,14 +44102,6 @@
       "security_code": "7803",
       "tier": 9
     },
-    "140120260901529765": {
-      "disclosed_at": "2026-09-01T12:20:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207948+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "13494",
-      "tier": 9
-    },
     "140120260901529767": {
       "disclosed_at": "2026-09-01T16:00:00+09:00",
       "first_seen": "2026-09-01T18:36:40.242666+09:00",
@@ -43849,14 +44110,6 @@
       "security_code": "8237",
       "tier": 3
     },
-    "140120260901529770": {
-      "disclosed_at": "2026-09-01T12:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207934+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "6273",
-      "tier": 9
-    },
     "140120260901529772": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
       "first_seen": "2026-09-01T18:36:40.243163+09:00",
@@ -43864,14 +44117,6 @@
       "posted": false,
       "security_code": "3758",
       "tier": 9
-    },
-    "140120260901529773": {
-      "disclosed_at": "2026-09-01T12:25:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207943+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "13264",
-      "tier": 3
     },
     "140120260901529774": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
@@ -43896,14 +44141,6 @@
       "posted": false,
       "security_code": "4287",
       "tier": 9
-    },
-    "140120260901529783": {
-      "disclosed_at": "2026-09-01T12:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207995+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "8894",
-      "tier": 3
     },
     "140120260901529785": {
       "disclosed_at": "2026-09-01T15:30:00+09:00",
@@ -43935,14 +44172,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "6337",
-      "tier": 9
-    },
-    "140120260901529800": {
-      "disclosed_at": "2026-09-01T12:30:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207929+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "4445",
       "tier": 9
     },
     "140120260901529803": {
@@ -43985,14 +44214,6 @@
       "security_code": "3317",
       "tier": 2
     },
-    "140120260901529824": {
-      "disclosed_at": "2026-09-01T13:00:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207881+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "15574",
-      "tier": 9
-    },
     "140120260901529827": {
       "disclosed_at": "2026-09-01T17:00:00+09:00",
       "first_seen": "2026-09-01T18:36:40.241889+09:00",
@@ -44031,14 +44252,6 @@
       "language": "ja",
       "posted": false,
       "security_code": "7047",
-      "tier": 3
-    },
-    "140120260901529837": {
-      "disclosed_at": "2026-09-01T13:10:00+09:00",
-      "first_seen": "2026-09-01T13:41:10.207876+09:00",
-      "language": "ja",
-      "posted": false,
-      "security_code": "587A4",
       "tier": 3
     },
     "140120260901529840": {
@@ -185481,6 +185694,14 @@
       "security_code": "6850",
       "tier": 9
     },
+    "140120261116581043": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547883+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7126",
+      "tier": 9
+    },
     "140120261116581044": {
       "disclosed_at": "2026-11-16T12:30:00+09:00",
       "first_seen": "2026-11-16T14:55:43.958221+09:00",
@@ -187313,6 +187534,14 @@
       "security_code": "5189",
       "tier": 3
     },
+    "140120261117581787": {
+      "disclosed_at": "2026-11-30T15:40:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545946+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4673",
+      "tier": 3
+    },
     "140120261117581804": {
       "disclosed_at": "2026-11-20T15:45:00+09:00",
       "first_seen": "2026-11-20T15:49:16.442710+09:00",
@@ -188249,6 +188478,14 @@
       "security_code": "598A",
       "tier": 1
     },
+    "140120261117582336": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546549+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3377",
+      "tier": 9
+    },
     "140120261117582341": {
       "disclosed_at": "2026-11-17T18:00:00+09:00",
       "first_seen": "2026-11-18T12:40:36.979613+09:00",
@@ -188608,6 +188845,14 @@
       "posted": false,
       "security_code": "465A",
       "tier": 3
+    },
+    "140120261118582499": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548410+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9890",
+      "tier": 1
     },
     "140120261118582512": {
       "disclosed_at": "2026-11-18T15:30:00+09:00",
@@ -189729,6 +189974,14 @@
       "security_code": "3168",
       "tier": 2
     },
+    "140120261118583005": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547390+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "589A",
+      "tier": 3
+    },
     "140120261118583013": {
       "disclosed_at": "2026-11-19T16:30:00+09:00",
       "first_seen": "2026-11-20T12:05:04.535232+09:00",
@@ -190337,6 +190590,14 @@
       "security_code": "2802",
       "tier": 1
     },
+    "140120261119583279": {
+      "disclosed_at": "2026-11-30T14:20:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548827+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3329",
+      "tier": 3
+    },
     "140120261119583281": {
       "disclosed_at": "2026-11-19T12:15:00+09:00",
       "first_seen": "2026-11-19T12:18:46.606886+09:00",
@@ -190681,6 +190942,14 @@
       "security_code": "218A",
       "tier": 1
     },
+    "140120261119583410": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547419+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "589A",
+      "tier": 3
+    },
     "140120261119583415": {
       "disclosed_at": "2026-11-19T15:30:00+09:00",
       "first_seen": "2026-11-19T15:57:13.953578+09:00",
@@ -191015,6 +191284,14 @@
       "language": "ja",
       "posted": false,
       "security_code": "9444",
+      "tier": 9
+    },
+    "140120261119583604": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547550+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6045",
       "tier": 9
     },
     "140120261119583609": {
@@ -193249,6 +193526,14 @@
       "security_code": "8804",
       "tier": 2
     },
+    "140120261120584524": {
+      "disclosed_at": "2026-11-30T14:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548969+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5986",
+      "tier": 1
+    },
     "140120261120584527": {
       "disclosed_at": "2026-11-25T16:00:00+09:00",
       "first_seen": "2026-11-25T17:00:10.405410+09:00",
@@ -194785,6 +195070,14 @@
       "security_code": "4015",
       "tier": 3
     },
+    "140120261124585321": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.841444+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "7059",
+      "tier": 1
+    },
     "140120261124585322": {
       "disclosed_at": "2026-11-24T17:00:00+09:00",
       "first_seen": "2026-11-24T18:30:03.436985+09:00",
@@ -195848,6 +196141,14 @@
       "posted": false,
       "security_code": "3283",
       "tier": 3
+    },
+    "140120261125585908": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545061+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3635",
+      "tier": 9
     },
     "140120261125585910": {
       "disclosed_at": "2026-11-25T16:00:00+09:00",
@@ -197225,6 +197526,14 @@
       "security_code": "414A",
       "tier": 3
     },
+    "140120261126586647": {
+      "disclosed_at": "2026-11-30T15:40:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545919+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4062",
+      "tier": 2
+    },
     "140120261126586652": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:25.698572+09:00",
@@ -197553,6 +197862,14 @@
       "security_code": "9861",
       "tier": 1
     },
+    "140120261126586801": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546921+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4369",
+      "tier": 3
+    },
     "140120261126586810": {
       "disclosed_at": "2026-11-26T16:00:00+09:00",
       "first_seen": "2026-11-26T16:52:22.268208+09:00",
@@ -197625,6 +197942,14 @@
       "security_code": "7928",
       "tier": 9
     },
+    "140120261126586863": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544450+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6111",
+      "tier": 1
+    },
     "140120261126586864": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:22.226227+09:00",
@@ -197640,6 +197965,14 @@
       "posted": true,
       "security_code": "7625",
       "tier": 1
+    },
+    "140120261126586875": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547276+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5137",
+      "tier": 3
     },
     "140120261126586877": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
@@ -197663,6 +197996,14 @@
       "language": "ja",
       "posted": false,
       "security_code": "3905",
+      "tier": 9
+    },
+    "140120261126586890": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545762+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9248",
       "tier": 9
     },
     "140120261126586894": {
@@ -197953,6 +198294,14 @@
       "security_code": "3848",
       "tier": 1
     },
+    "140120261126587065": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545152+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3967",
+      "tier": 1
+    },
     "140120261126587074": {
       "disclosed_at": "2026-11-26T17:00:00+09:00",
       "first_seen": "2026-11-27T13:11:39.062365+09:00",
@@ -198073,6 +198422,14 @@
       "security_code": "3842",
       "tier": 9
     },
+    "140120261126587168": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547855+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7110",
+      "tier": 9
+    },
     "140120261126587176": {
       "disclosed_at": "2026-11-27T16:00:00+09:00",
       "first_seen": "2026-11-27T16:52:25.697536+09:00",
@@ -198088,6 +198445,14 @@
       "posted": false,
       "security_code": "7181",
       "tier": 3
+    },
+    "140120261126587179": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547665+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6574",
+      "tier": 1
     },
     "140120261126587182": {
       "disclosed_at": "2026-11-26T18:38:00+09:00",
@@ -198369,6 +198734,14 @@
       "security_code": "6282",
       "tier": 1
     },
+    "140120261127587296": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548296+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9267",
+      "tier": 2
+    },
     "140120261127587297": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:25.699005+09:00",
@@ -198440,6 +198813,22 @@
       "posted": false,
       "security_code": "2587",
       "tier": 3
+    },
+    "140120261127587321": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547638+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6558",
+      "tier": 2
+    },
+    "140120261127587323": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548081+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8742",
+      "tier": 1
     },
     "140120261127587327": {
       "disclosed_at": "2026-11-27T10:15:00+09:00",
@@ -198575,6 +198964,14 @@
       "language": "ja",
       "posted": false,
       "security_code": "144A",
+      "tier": 3
+    },
+    "140120261127587412": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545208+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4114",
       "tier": 3
     },
     "140120261127587414": {
@@ -198857,6 +199254,14 @@
       "security_code": "5616",
       "tier": 3
     },
+    "140120261127587566": {
+      "disclosed_at": "2026-11-30T13:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.549110+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6981",
+      "tier": 3
+    },
     "140120261127587572": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:25.013201+09:00",
@@ -199073,6 +199478,14 @@
       "security_code": "6393",
       "tier": 9
     },
+    "140120261127587653": {
+      "disclosed_at": "2026-11-30T15:31:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546001+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4784",
+      "tier": 3
+    },
     "140120261127587655": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:25.698103+09:00",
@@ -199249,6 +199662,14 @@
       "security_code": "7134",
       "tier": 3
     },
+    "140120261127587743": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548325+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9509",
+      "tier": 3
+    },
     "140120261127587744": {
       "disclosed_at": "2026-11-27T17:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420630+09:00",
@@ -199297,6 +199718,14 @@
       "security_code": "2370",
       "tier": 9
     },
+    "140120261127587770": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545324+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4777",
+      "tier": 3
+    },
     "140120261127587773": {
       "disclosed_at": "2026-11-27T16:00:00+09:00",
       "first_seen": "2026-11-27T16:52:25.696803+09:00",
@@ -199312,6 +199741,22 @@
       "posted": false,
       "security_code": "2157",
       "tier": 2
+    },
+    "140120261127587783": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548641+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5184",
+      "tier": 3
+    },
+    "140120261127587786": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548612+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5184",
+      "tier": 1
     },
     "140120261127587795": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
@@ -199393,6 +199838,14 @@
       "security_code": "2972",
       "tier": 1
     },
+    "140120261127587812": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547203+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4891",
+      "tier": 3
+    },
     "140120261127587814": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
       "first_seen": "2026-11-27T16:52:25.698314+09:00",
@@ -199440,6 +199893,22 @@
       "posted": false,
       "security_code": "603A",
       "tier": 3
+    },
+    "140120261127587834": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545089+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3835",
+      "tier": 1
+    },
+    "140120261127587835": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544157+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "5966",
+      "tier": 1
     },
     "140120261127587842": {
       "disclosed_at": "2026-11-27T15:30:00+09:00",
@@ -199601,6 +200070,22 @@
       "security_code": "576A",
       "tier": 9
     },
+    "140120261127587915": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547958+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7628",
+      "tier": 3
+    },
+    "140120261127587916": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547005+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4433",
+      "tier": 3
+    },
     "140120261127587919": {
       "disclosed_at": "2026-11-27T16:00:00+09:00",
       "first_seen": "2026-11-27T16:52:25.696665+09:00",
@@ -199679,6 +200164,14 @@
       "language": "ja",
       "posted": true,
       "security_code": "4436",
+      "tier": 1
+    },
+    "140120261127587955": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.015163+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3628",
       "tier": 1
     },
     "140120261127587960": {
@@ -199761,6 +200254,14 @@
       "security_code": "652A",
       "tier": 1
     },
+    "140120261127588001": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547062+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4579",
+      "tier": 3
+    },
     "140120261127588002": {
       "disclosed_at": "2026-11-27T16:50:00+09:00",
       "first_seen": "2026-11-27T16:52:25.696352+09:00",
@@ -199825,6 +200326,14 @@
       "security_code": "2764",
       "tier": 9
     },
+    "140120261127588047": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547721+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6597",
+      "tier": 3
+    },
     "140120261127588054": {
       "disclosed_at": "2026-11-27T17:40:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420563+09:00",
@@ -199839,6 +200348,14 @@
       "language": "ja",
       "posted": false,
       "security_code": "2345",
+      "tier": 3
+    },
+    "140120261127588065": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548269+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9226",
       "tier": 3
     },
     "140120261127588074": {
@@ -199865,6 +200382,14 @@
       "security_code": "670A",
       "tier": 3
     },
+    "140120261127588111": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546606+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3471",
+      "tier": 3
+    },
     "140120261127588115": {
       "disclosed_at": "2026-11-30T08:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420934+09:00",
@@ -199889,6 +200414,14 @@
       "security_code": "670A",
       "tier": 3
     },
+    "140120261127588128": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546635+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3471",
+      "tier": 3
+    },
     "140120261127588129": {
       "disclosed_at": "2026-11-30T08:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420949+09:00",
@@ -199897,12 +200430,68 @@
       "security_code": "670A",
       "tier": 3
     },
+    "140120261127588132": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544646+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8392",
+      "tier": 9
+    },
+    "140120261127588133": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547930+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7356",
+      "tier": 9
+    },
     "140120261127588136": {
       "disclosed_at": "2026-11-27T19:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420514+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "650A",
+      "tier": 3
+    },
+    "140120261127588140": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545124+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3967",
+      "tier": 1
+    },
+    "140120261127588141": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.182923+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3967",
+      "tier": 1
+    },
+    "140120261127588155": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546665+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3471",
+      "tier": 3
+    },
+    "140120261128588176": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.436829+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "8252",
+      "tier": 1
+    },
+    "140120261129587991": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544964+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2654",
       "tier": 3
     },
     "140120261129587995": {
@@ -199977,6 +200566,62 @@
       "security_code": "5122",
       "tier": 3
     },
+    "140120261130588201": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:36.944275+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3628",
+      "tier": 1
+    },
+    "140120261130588202": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545033+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3628",
+      "tier": 1
+    },
+    "140120261130588209": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.494900+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "1786",
+      "tier": 1
+    },
+    "140120261130588214": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.382044+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "6960",
+      "tier": 1
+    },
+    "140120261130588217": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545180+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4059",
+      "tier": 9
+    },
+    "140120261130588218": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547034+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4502",
+      "tier": 3
+    },
+    "140120261130588221": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546577+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3468",
+      "tier": 3
+    },
     "140120261130588234": {
       "disclosed_at": "2026-11-30T10:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420837+09:00",
@@ -199993,6 +200638,22 @@
       "security_code": "16714",
       "tier": 9
     },
+    "140120261130588253": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545706+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8708",
+      "tier": 3
+    },
+    "140120261130588258": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546694+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3490",
+      "tier": 3
+    },
     "140120261130588261": {
       "disclosed_at": "2026-11-30T10:30:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420822+09:00",
@@ -200001,12 +200662,44 @@
       "security_code": "6877",
       "tier": 1
     },
+    "140120261130588264": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546735+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "366A",
+      "tier": 3
+    },
+    "140120261130588267": {
+      "disclosed_at": "2026-11-30T13:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.549054+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "1898",
+      "tier": 9
+    },
+    "140120261130588269": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547749+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6745",
+      "tier": 2
+    },
     "140120261130588272": {
       "disclosed_at": "2026-11-30T10:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420852+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "2901",
+      "tier": 3
+    },
+    "140120261130588273": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545406+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5982",
       "tier": 3
     },
     "140120261130588278": {
@@ -200017,6 +200710,78 @@
       "security_code": "3086",
       "tier": 1
     },
+    "140120261130588280": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544501+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6326",
+      "tier": 9
+    },
+    "140120261130588284": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.543301+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "2334",
+      "tier": 1
+    },
+    "140120261130588285": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546330+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3088",
+      "tier": 1
+    },
+    "140120261130588292": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.307891+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "8349",
+      "tier": 1
+    },
+    "140120261130588301": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547579+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6255",
+      "tier": 3
+    },
+    "140120261130588306": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547104+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4665",
+      "tier": 3
+    },
+    "140120261130588307": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546056+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "1445",
+      "tier": 3
+    },
+    "140120261130588308": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.322189+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "6771",
+      "tier": 1
+    },
+    "140120261130588310": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548109+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8938",
+      "tier": 3
+    },
     "140120261130588311": {
       "disclosed_at": "2026-11-30T10:30:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420829+09:00",
@@ -200024,6 +200789,22 @@
       "posted": false,
       "security_code": "9446",
       "tier": 9
+    },
+    "140120261130588323": {
+      "disclosed_at": "2026-11-30T13:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.549082+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2809",
+      "tier": 2
+    },
+    "140120261130588336": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546236+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "302A",
+      "tier": 3
     },
     "140120261130588344": {
       "disclosed_at": "2026-11-30T11:00:00+09:00",
@@ -200033,6 +200814,22 @@
       "security_code": "4045",
       "tier": 3
     },
+    "140120261130588348": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546893+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "431A",
+      "tier": 1
+    },
+    "140120261130588350": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548013+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8103",
+      "tier": 1
+    },
     "140120261130588353": {
       "disclosed_at": "2026-11-30T11:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420811+09:00",
@@ -200040,6 +200837,86 @@
       "posted": false,
       "security_code": "5598",
       "tier": 3
+    },
+    "140120261130588357": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546426+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3113",
+      "tier": 3
+    },
+    "140120261130588369": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544334+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3678",
+      "tier": 3
+    },
+    "140120261130588370": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544422+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5803",
+      "tier": 9
+    },
+    "140120261130588371": {
+      "disclosed_at": "2026-11-30T14:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548912+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3461",
+      "tier": 3
+    },
+    "140120261130588373": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548669+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5184",
+      "tier": 3
+    },
+    "140120261130588374": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546950+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4377",
+      "tier": 3
+    },
+    "140120261130588381": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544304+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3678",
+      "tier": 2
+    },
+    "140120261130588397": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546836+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4056",
+      "tier": 3
+    },
+    "140120261130588403": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547304+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5301",
+      "tier": 9
+    },
+    "140120261130588406": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.960135+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "438A",
+      "tier": 1
     },
     "140120261130588420": {
       "disclosed_at": "2026-11-30T11:45:00+09:00",
@@ -200057,6 +200934,14 @@
       "security_code": "4575",
       "tier": 1
     },
+    "140120261130588423": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548353+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9616",
+      "tier": 3
+    },
     "140120261130588426": {
       "disclosed_at": "2026-11-30T12:00:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420734+09:00",
@@ -200065,12 +200950,36 @@
       "security_code": "2551",
       "tier": 9
     },
+    "140120261130588430": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545734+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8968",
+      "tier": 3
+    },
+    "140120261130588437": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548438+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9934",
+      "tier": 1
+    },
     "140120261130588440": {
       "disclosed_at": "2026-11-30T11:50:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420765+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "13264",
+      "tier": 3
+    },
+    "140120261130588443": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546084+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "1911",
       "tier": 3
     },
     "140120261130588445": {
@@ -200081,12 +200990,52 @@
       "security_code": "15574",
       "tier": 9
     },
+    "140120261130588448": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545614+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7176",
+      "tier": 3
+    },
+    "140120261130588449": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.041534+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "9360",
+      "tier": 1
+    },
     "140120261130588459": {
       "disclosed_at": "2026-11-30T12:15:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420713+09:00",
       "language": "ja",
       "posted": false,
       "security_code": "587A4",
+      "tier": 3
+    },
+    "140120261130588461": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547175+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4840",
+      "tier": 3
+    },
+    "140120261130588462": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.716395+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "7377",
+      "tier": 1
+    },
+    "140120261130588466": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544273+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3547",
       "tier": 3
     },
     "140120261130588467": {
@@ -200097,6 +201046,22 @@
       "security_code": "3372",
       "tier": 3
     },
+    "140120261130588472": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546977+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4433",
+      "tier": 3
+    },
+    "140120261130588477": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547333+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5532",
+      "tier": 2
+    },
     "140120261130588481": {
       "disclosed_at": "2026-11-30T12:15:00+09:00",
       "first_seen": "2026-11-30T12:21:33.420721+09:00",
@@ -200104,11 +201069,771 @@
       "posted": false,
       "security_code": "9213",
       "tier": 2
+    },
+    "140120261130588486": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546520+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3252",
+      "tier": 3
+    },
+    "140120261130588489": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546113+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "1911",
+      "tier": 2
+    },
+    "140120261130588495": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546208+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2590",
+      "tier": 3
+    },
+    "140120261130588505": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548720+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7819",
+      "tier": 9
+    },
+    "140120261130588514": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546454+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3189",
+      "tier": 3
+    },
+    "140120261130588521": {
+      "disclosed_at": "2026-11-30T15:40:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545973+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6159",
+      "tier": 3
+    },
+    "140120261130588523": {
+      "disclosed_at": "2026-11-30T14:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548997+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7283",
+      "tier": 1
+    },
+    "140120261130588528": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548192+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9022",
+      "tier": 9
+    },
+    "140120261130588542": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547793+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6835",
+      "tier": 1
+    },
+    "140120261130588545": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.122298+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "9101",
+      "tier": 1
+    },
+    "140120261130588550": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548748+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8783",
+      "tier": 1
+    },
+    "140120261130588555": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.160179+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3093",
+      "tier": 1
+    },
+    "140120261130588559": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546370+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3093",
+      "tier": 1
+    },
+    "140120261130588568": {
+      "disclosed_at": "2026-11-30T15:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545855+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3415",
+      "tier": 3
+    },
+    "140120261130588573": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544363+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5033",
+      "tier": 9
+    },
+    "140120261130588576": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547448+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6030",
+      "tier": 1
+    },
+    "140120261130588577": {
+      "disclosed_at": "2026-11-30T15:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545883+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3415",
+      "tier": 3
+    },
+    "140120261130588580": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544734+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9934",
+      "tier": 9
+    },
+    "140120261130588587": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547493+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6030",
+      "tier": 3
+    },
+    "140120261130588590": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545235+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4177",
+      "tier": 3
+    },
+    "140120261130588591": {
+      "disclosed_at": "2026-11-30T15:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.102882+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3415",
+      "tier": 1
+    },
+    "140120261130588594": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:36.751248+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "2972",
+      "tier": 1
+    },
+    "140120261130588595": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:36.808810+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "2972",
+      "tier": 1
+    },
+    "140120261130588598": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547361+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5884",
+      "tier": 2
+    },
+    "140120261130588602": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546864+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4176",
+      "tier": 3
+    },
+    "140120261130588607": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547986+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7745",
+      "tier": 9
+    },
+    "140120261130588613": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548136+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8976",
+      "tier": 3
+    },
+    "140120261130588616": {
+      "disclosed_at": "2026-11-30T14:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548776+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4206",
+      "tier": 3
+    },
+    "140120261130588617": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548164+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8976",
+      "tier": 3
+    },
+    "140120261130588620": {
+      "disclosed_at": "2026-11-30T15:31:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546029+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9449",
+      "tier": 3
+    },
+    "140120261130588632": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544818+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2432",
+      "tier": 3
+    },
+    "140120261130588634": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544846+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2432",
+      "tier": 2
+    },
+    "140120261130588638": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544873+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2432",
+      "tier": 1
+    },
+    "140120261130588639": {
+      "disclosed_at": "2026-11-30T15:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545798+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2652",
+      "tier": 3
+    },
+    "140120261130588644": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546764+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "369A",
+      "tier": 3
+    },
+    "140120261130588647": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544790+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2244",
+      "tier": 9
+    },
+    "140120261130588653": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548527+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3808",
+      "tier": 1
+    },
+    "140120261130588654": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.418795+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "1813",
+      "tier": 1
+    },
+    "140120261130588656": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548555+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3808",
+      "tier": 1
+    },
+    "140120261130588660": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548584+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3808",
+      "tier": 3
+    },
+    "140120261130588676": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.603914+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "4668",
+      "tier": 1
+    },
+    "140120261130588684": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546264+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3031",
+      "tier": 3
+    },
+    "140120261130588685": {
+      "disclosed_at": "2026-11-30T14:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.549026+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7380",
+      "tier": 9
+    },
+    "140120261130588687": {
+      "disclosed_at": "2026-11-30T14:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548941+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5570",
+      "tier": 3
+    },
+    "140120261130588691": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546492+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3197",
+      "tier": 1
+    },
+    "140120261130588693": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546292+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3031",
+      "tier": 9
+    },
+    "140120261130588709": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546807+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "401A",
+      "tier": 3
+    },
+    "140120261130588712": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:36.866293+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "2432",
+      "tier": 1
+    },
+    "140120261130588720": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544906+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2432",
+      "tier": 3
+    },
+    "140120261130588722": {
+      "disclosed_at": "2026-11-30T14:01:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548884+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3710",
+      "tier": 9
+    },
+    "140120261130588733": {
+      "disclosed_at": "2026-11-30T14:20:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548856+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3329",
+      "tier": 1
+    },
+    "140120261130588738": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.248254+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3063",
+      "tier": 1
+    },
+    "140120261130588754": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544675+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8887",
+      "tier": 1
+    },
+    "140120261130588758": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.490133+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "8887",
+      "tier": 1
+    },
+    "140120261130588759": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546179+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "245A",
+      "tier": 3
+    },
+    "140120261130588762": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544560+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7865",
+      "tier": 3
+    },
+    "140120261130588766": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.780399+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3796",
+      "tier": 1
+    },
+    "140120261130588767": {
+      "disclosed_at": "2026-11-30T14:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.358982+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "9444",
+      "tier": 1
+    },
+    "140120261130588768": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545263+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4260",
+      "tier": 2
+    },
+    "140120261130588773": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548240+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9110",
+      "tier": 9
+    },
+    "140120261130588774": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.904792+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "7326",
+      "tier": 1
+    },
+    "140120261130588778": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544589+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7865",
+      "tier": 1
+    },
+    "140120261130588783": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547693+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6594",
+      "tier": 9
+    },
+    "140120261130588784": {
+      "disclosed_at": "2026-11-30T15:45:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545827+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "325A",
+      "tier": 3
+    },
+    "140120261130588786": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544707+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "8887",
+      "tier": 3
+    },
+    "140120261130588787": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547147+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4813",
+      "tier": 3
+    },
+    "140120261130588795": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547607+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6305",
+      "tier": 1
+    },
+    "140120261130588796": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544935+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "245A",
+      "tier": 3
+    },
+    "140120261130588802": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544617+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7865",
+      "tier": 2
+    },
+    "140120261130588811": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547522+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6031",
+      "tier": 2
+    },
+    "140120261130588812": {
+      "disclosed_at": "2026-11-30T15:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548498+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "20704",
+      "tier": 9
+    },
+    "140120261130588817": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545433+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6268",
+      "tier": 2
+    },
+    "140120261130588819": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544236+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "2901",
+      "tier": 3
+    },
+    "140120261130588820": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545650+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7984",
+      "tier": 9
+    },
+    "140120261130588831": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.216531+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "3624",
+      "tier": 1
+    },
+    "140120261130588844": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.071315+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "4933",
+      "tier": 1
+    },
+    "140120261130588847": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.548381+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "9831",
+      "tier": 1
+    },
+    "140120261130588851": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.271710+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "4582",
+      "tier": 1
+    },
+    "140120261130588854": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546141+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "198A",
+      "tier": 9
+    },
+    "140120261130588857": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.547231+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "4933",
+      "tier": 9
+    },
+    "140120261130588862": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545472+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6268",
+      "tier": 2
+    },
+    "140120261130588863": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:37.664618+09:00",
+      "language": "ja",
+      "posted": true,
+      "security_code": "281A",
+      "tier": 1
+    },
+    "140120261130588865": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545501+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6268",
+      "tier": 3
+    },
+    "140120261130588869": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545529+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6268",
+      "tier": 3
+    },
+    "140120261130588871": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545351+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5578",
+      "tier": 3
+    },
+    "140120261130588893": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545378+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5578",
+      "tier": 3
+    },
+    "140120261130588894": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545586+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7172",
+      "tier": 3
+    },
+    "140120261130588895": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544994+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3103",
+      "tier": 3
+    },
+    "140120261130588897": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545679+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7984",
+      "tier": 3
+    },
+    "140120261130588910": {
+      "disclosed_at": "2026-11-30T15:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.546399+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "3093",
+      "tier": 1
+    },
+    "140120261130588914": {
+      "disclosed_at": "2026-11-30T16:10:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544763+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "414A",
+      "tier": 3
+    },
+    "140120261130588915": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545290+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "428A",
+      "tier": 3
+    },
+    "140120261130588920": {
+      "disclosed_at": "2026-11-30T16:00:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.545558+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "6493",
+      "tier": 1
+    },
+    "140120261130588998": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544532+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "7719",
+      "tier": 3
+    },
+    "140120261130589008": {
+      "disclosed_at": "2026-11-30T16:30:00+09:00",
+      "first_seen": "2026-11-30T16:39:38.544393+09:00",
+      "language": "ja",
+      "posted": false,
+      "security_code": "5133",
+      "tier": 9
     }
   },
   "processed_research_reply_ts": [],
   "research_daily": {
-    "count": 4,
+    "count": 8,
     "date": "2026-11-30"
   },
   "schema_version": 1,
